@@ -1,14 +1,13 @@
 import React, { useState } from 'react';
 import { Html } from '@react-three/drei';
 import { SCREEN } from '../config.js';
-const BASE = import.meta.env.BASE_URL;
 const projects = [
   {
     number: '01',
     title: 'Volumetric Display; Creates 3D Images',
     type: 'Mechatronics Project',
     summary: 'Over a couple weeks, I prototyped and built an ESP32-controlled volumetric display prototype using a rotating LED matrix.',
-    image: `${BASE}/images/VDisplayIRL.jpeg`,
+    image: `/images/VDisplayIRL.jpeg`,
 
     content: [
       {
@@ -18,17 +17,17 @@ const projects = [
       {
         heading: 'CAD and Mechanical Design',
         text: 'Describe how you designed the mechanical assembly and developed the CAD model.sads',
-        image: `${BASE}/images/VDisplayCAD.png`
+        image: `/images/VDisplayCAD.png`
       },
       {
         heading: 'Electronics and Programming',
         text: 'Describe the electronics, wiring, and programming.',
-        image: `${BASE}/images/VDisplayElectronics.png`
+        image: `/images/VDisplayElectronics.png`
       },
       {
         heading: 'Final Result',
         text: 'Describe how the finished prototype worked.',
-        image: `${BASE}/images/VDisplayIRL.jpeg`
+        image: `/images/VDisplayIRL.jpeg`
       }
     ],
 
@@ -41,7 +40,7 @@ const projects = [
     type: 'Biomedical Engineering Internship Project',
     summary: 'I worked with spine surgeons to identify challenges with accessing certain levels of the cervical spine during ACDF procedures.',
 
-    image: `${BASE}/images/ACDFCover.png`,
+    image: `/images/ACDFCover.png`,
 
     content: [
       {
@@ -55,12 +54,12 @@ const projects = [
       {
         heading: 'Design Process',
         text: 'Describe how you developed thinner plates and optimized screw trajectories.',
-        image: `${BASE}/images/ACDFDesign.png`
+        image: `/images/ACDFDesign.png`
       },
       {
         heading: 'Final Designs',
         text: 'Explain the final designs and the engineering decisions behind them.',
-        image: `${BASE}/images/ACDFFinal.png`
+        image: `/images/ACDFFinal.png`
       }
     ],
 
@@ -72,7 +71,7 @@ const projects = [
     title: "Chua's Circuit",
     type: 'Playing Around With Electronics',
     summary: 'I built a working Chua’s circuit from scratch, exploring how a simple arrangement of electronic components can produce complex, seemingly random behavior',
-    image: `${BASE}/images/ChuaCover.png`,
+    image: `/images/ChuaCover.png`,
 
     content: [
       {
@@ -82,14 +81,14 @@ const projects = [
       {
         heading: 'Mechanical Design',
         text: 'Describe the mechanical design.',
-        image: `${BASE}/images/ChuaDesk.png`,
+        image: `/images/ChuaDesk.png`,
         imageWidth: '60%',
         imageHeight: '800px'
       },
       {
         heading: 'Testing',
         text: 'Describe your testing process.',
-        image: `${BASE}/images/RobotTesting.png`
+        image: `/images/RobotTesting.png`
       }
     ],
 
@@ -101,7 +100,7 @@ const projects = [
     title: 'Davinci Endoloop',
     type: 'Biomedical Engineering Internship Project',
     summary: 'A short description of the program, tool, or process you built.',
-    image: `${BASE}/images/Endoloop.png`,
+    image: `/images/Endoloop.png`,
 
     content: [
       {
@@ -111,7 +110,7 @@ const projects = [
       {
         heading: 'Development',
         text: 'Explain how you built it.',
-        image: `${BASE}/images/selfie.jpeg`
+        image: `/images/selfie.jpeg`
       },
       {
         heading: 'Results',
@@ -162,7 +161,7 @@ const projects = [
       {
         heading: 'Build Process',
         text: 'Explain how you made it.',
-        image: `${BASE}/images/PersonalBuild.png`
+        image: `/images/PersonalBuild.png`
       },
       {
         heading: 'Final Result',
@@ -194,7 +193,7 @@ function ScreenContent() {
         <section className="screen-hero">
           <div className="eyebrow">
             <img
-              src={`${BASE}/images/cornell.png`}
+              src={`/images/cornell.png`}
               alt="Cornell logo"
               style={{ width: '70px', height: '70px', objectFit: 'contain', verticalAlign: 'middle', marginRight: '7px' }}
             />
