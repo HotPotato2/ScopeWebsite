@@ -7,50 +7,169 @@ const projects = [
     number: '01',
     title: 'Volumetric Display; Creates 3D Images',
     type: 'Mechatronics Project',
-    summary: 'Over a couple weeks, I prototyped and built an ESP32-controlled volumetric display prototype using a rotating LED matrix, see some of the process and CAD files inside.',
+    summary: 'Over a couple weeks, I prototyped and built an ESP32-controlled volumetric display prototype using a rotating LED matrix.',
     image: '/images/VDisplayIRL.jpeg',
-    tags: ['CAD', 'Prototyping', 'Testing'],
+
+    content: [
+      {
+        heading: 'Overview',
+        text: 'I designed and built an ESP32-controlled volumetric display using a rotating LED matrix.'
+      },
+      {
+        heading: 'CAD and Mechanical Design',
+        text: 'Describe how you designed the mechanical assembly and developed the CAD model.sads',
+        image: '/images/VDisplayCAD.png'
+      },
+      {
+        heading: 'Electronics and Programming',
+        text: 'Describe the electronics, wiring, and programming.',
+        image: '/images/VDisplayElectronics.png'
+      },
+      {
+        heading: 'Final Result',
+        text: 'Describe how the finished prototype worked.',
+        image: '/images/VDisplayIRL.jpeg'
+      }
+    ],
+
+    tags: ['CAD', 'Prototyping', 'Testing']
   },
+
   {
     number: '02',
     title: 'Low Profile System for ACDF',
     type: 'Biomedical Engineering Internship Project',
-    summary: 'I worked with spine surgeons to identify challenges with accessing certain levels of the cervical spine during ACDF procedures and designed thinner, more accessible plates to make implantation easier without compromising stability.',
+    summary: 'I worked with spine surgeons to identify challenges with accessing certain levels of the cervical spine during ACDF procedures.',
+
     image: '/images/ACDFCover.png',
-    tags: ['Arduino', 'Circuits', 'Soldering'],
+
+    content: [
+      {
+        heading: 'Background',
+        text: 'Over my internship at Mount Sinai’s BioDesign Engineering Lab, I worked with surgeons to identify areas of unmet clinical need.'
+      },
+      {
+        heading: 'Problem Identification',
+        text: 'Explain the challenges associated with accessing upper and lower cervical levels during ACDF procedures.'
+      },
+      {
+        heading: 'Design Process',
+        text: 'Describe how you developed thinner plates and optimized screw trajectories.',
+        image: '/images/ACDFDesign.png'
+      },
+      {
+        heading: 'Final Designs',
+        text: 'Explain the final designs and the engineering decisions behind them.',
+        image: '/images/ACDFFinal.png'
+      }
+    ],
+
+    tags: ['CAD', 'Biomedical Design', 'Research']
   },
+
   {
     number: '03',
-    title: "Chua's Circuit",
+    title: 'Robotics Project',
     type: 'ROBOTICS',
     summary: 'A short description of the robot or system and the main challenge you solved.',
     image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+03',
-    tags: ['Controls', 'Motors', 'CAD'],
+
+    content: [
+      {
+        heading: 'Overview',
+        text: 'Describe your robotics project here.'
+      },
+      {
+        heading: 'Mechanical Design',
+        text: 'Describe the mechanical design.',
+        image: '/images/RobotCAD.png'
+      },
+      {
+        heading: 'Testing',
+        text: 'Describe your testing process.',
+        image: '/images/RobotTesting.png'
+      }
+    ],
+
+    tags: ['Controls', 'Motors', 'CAD']
   },
+
   {
     number: '04',
     title: 'Software or Programming Project',
     type: 'SOFTWARE',
     summary: 'A short description of the program, tool, or process you built.',
     image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+04',
-    tags: ['Python', 'Data', 'Automation'],
+
+    content: [
+      {
+        heading: 'Overview',
+        text: 'Describe your software project.'
+      },
+      {
+        heading: 'Development',
+        text: 'Explain how you built it.',
+        image: '/images/SoftwareScreenshot.png'
+      },
+      {
+        heading: 'Results',
+        text: 'Explain what the software accomplishes.'
+      }
+    ],
+
+    tags: ['Python', 'Data', 'Automation']
   },
+
   {
     number: '05',
     title: 'Research Project',
     type: 'RESEARCH',
     summary: 'A short description of the question you explored and what you found.',
     image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+05',
-    tags: ['Research', 'Analysis', 'Writing'],
+
+    content: [
+      {
+        heading: 'Background',
+        text: 'Describe the research question.'
+      },
+      {
+        heading: 'Methodology',
+        text: 'Explain your research process.'
+      },
+      {
+        heading: 'Findings',
+        text: 'Describe your findings.'
+      }
+    ],
+
+    tags: ['Research', 'Analysis', 'Writing']
   },
+
   {
     number: '06',
     title: 'Personal Build',
     type: 'PERSONAL PROJECT',
     summary: 'A short description of something you built or experimented with on your own.',
     image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+06',
-    tags: ['Fabrication', 'Design', 'Testing'],
-  },
+
+    content: [
+      {
+        heading: 'Overview',
+        text: 'Describe your personal build.'
+      },
+      {
+        heading: 'Build Process',
+        text: 'Explain how you made it.',
+        image: '/images/PersonalBuild.png'
+      },
+      {
+        heading: 'Final Result',
+        text: 'Show what you accomplished.'
+      }
+    ],
+
+    tags: ['Fabrication', 'Design', 'Testing']
+  }
 ];
 
 function ScreenContent() {
@@ -129,22 +248,23 @@ function ScreenContent() {
             <h2>{selectedProject.title}</h2>
             <img className="detail-image" src={selectedProject.image} alt={`${selectedProject.title} placeholder`} />
             <p>{selectedProject.summary}</p>
-            <h3>About this project</h3>
-            <p>
-              Over my internship at Mount Sinai’s BioDesign Engineering Lab, I was tasked with speaking with surgeons to identify areas of unmet clinical need and opportunities to improve existing medical devices. One case that stood out to me involved Anterior Cervical Discectomy and Fusion (ACDF), a procedure used to treat conditions such as degenerative disc disease, spinal stenosis, and cervical radiculopathy.
+            {selectedProject.content.map((section, index) => (
+  <div className="project-content-section" key={index}>
 
-During conversations with spine surgeons, I learned that although ACDF is commonly performed in the middle of the cervical spine, operating at the upper and lower cervical levels can be particularly challenging. At these levels, surrounding anatomy, such as the mandible and sternum, can obstruct the surgeon’s view and limit access to the vertebrae. This makes it difficult to properly position and secure traditional anterior cervical plates, particularly in patients with short necks, barrel chests, or severe cervical lordosis.
+    <h3>{section.heading}</h3>
 
-Existing solutions, including low-profile and zero-profile implants, can make insertion easier by reducing the amount of space needed for instrumentation. However, these devices often rely on fewer fixation points, potentially compromising stability compared to traditional four-screw plates. This presented an opportunity to develop a hybrid implant that combined the accessibility of low-profile systems with the stability of a traditional cervical plate.
+    <p>{section.text}</p>
 
-I worked on designing ACDF plates specifically for difficult-to-access cervical levels, including C2–C3 and C6–T1. My work involved determining the overall plate geometry and optimizing screw trajectories and insertion angles to accommodate the anatomical limitations surgeons encounter at these levels. I also collaborated with spine surgeons to refine the designs, focusing on making the implants thinner and easier to position and install using standard surgical instruments.
+    {section.image && (
+      <img
+        className="project-content-image"
+        src={section.image}
+        alt={section.heading}
+      />
+    )}
 
-The goal of the project was to develop a plate that would allow surgeons to maintain stable fixation while improving accessibility at the upper and lower cervical spine, ultimately making technically challenging ACDF procedures easier to perform.
-            </p>
-            <h3>What I worked on</h3>
-            <p>
-              Describe your part in the project, the tools or materials you used, and anything you learned along the way.
-            </p>
+  </div>
+))}
             <div className="project-tags">
               {selectedProject.tags.map((tag) => <span key={tag}>{tag}</span>)}
             </div>
