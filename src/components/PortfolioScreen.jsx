@@ -54,12 +54,21 @@ const projects = [
       {
         heading: 'Design Process',
         text: 'Describe how you developed thinner plates and optimized screw trajectories.',
-        image: `/images/ACDFDesign.png`
+        image: `/images/ACDFFront.png`,
+        imageWidth: '50%',
+        imageHeight: '800px'
+      },
+      {
+          image: `/images/ACDFSide.png`,
+        imageWidth: '50%',
+        imageHeight: '800px'
       },
       {
         heading: 'Final Designs',
         text: 'Explain the final designs and the engineering decisions behind them.',
-        image: `/images/ACDFFinal.png`
+        image: `/images/selfie.jpeg`,
+        imageWidth: '50%',
+        imageHeight: '800px'
       }
     ],
 
@@ -87,17 +96,25 @@ const projects = [
       },
       {
         heading: 'Some good images of the double-scroll attractor',
-        image: `/images/Chua1.jpg`,
-        imageWidth: '60%'
+        mediaColumns: 3,
+        media: [
+          {
+            type: 'image',
+            src: '/images/Chua1.jpg',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/Chua2.jpg',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/Chua3.jpg',
+            width: '100%', 
+          }
+        ]
       },
-      {
-        image: `/images/Chua2.jpg`,
-        imageWidth: '60%'
-      },
-      {
-        image: `/images/Chua3.jpg`,
-        imageWidth: '60%'
-      }
     ],
 
     tags: ['Controls', 'Motors', 'CAD']
@@ -265,12 +282,54 @@ function ScreenContent() {
             <p>{selectedProject.summary}</p>
             {selectedProject.content.map((section, index) => (
               <div className="project-content-section" key={index}>
-
                 <h3>{section.heading}</h3>
-
                 <p>{section.text}</p>
+                {section.media && (
+                  <div
+                    className="project-media"
+                    style={{
+                      gridTemplateColumns: `repeat(${section.mediaColumns || 2}, minmax(0, 1fr))`
+                    }}
+                  >
+                    {section.media.map((item, i) => (
+                      <div className="project-media-item" key={i}>
 
-                {section.image && (
+                        {item.type === 'video' ? (
+                          <video
+                            controls
+                            preload="metadata"
+                            style={{
+                              width: item.width || '100%',
+                              height: item.height || 'auto',
+                              objectFit: item.fit || 'contain'
+                            }}
+                          >
+                            <source src={item.src} type="video/mp4" />
+                          </video>
+                        ) : (
+                          <img
+                            src={item.src}
+                            alt={item.caption || section.heading}
+                            style={{
+                              width: item.width || '100%',
+                              height: item.height || 'auto',
+                              objectFit: item.fit || 'contain'
+                            }}
+                          />
+                        )}
+
+                        {item.caption && (
+                          <span className="project-media-caption">
+                            {item.caption}
+                          </span>
+                        )}
+
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+              {!section.media && section.image && (
                 <img
                   className="project-content-image"
                   src={section.image}
