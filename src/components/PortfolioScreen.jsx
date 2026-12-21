@@ -82,7 +82,9 @@ const projects = [
       {
         heading: 'Mechanical Design',
         text: 'Describe the mechanical design.',
-        image: '/images/ChuaDesk.png'
+        image: '/images/ChuaDesk.png',
+        imageWidth: '60%',
+        imageHeight: '800px'
       },
       {
         heading: 'Testing',
@@ -96,10 +98,10 @@ const projects = [
 
   {
     number: '04',
-    title: 'Software or Programming Project',
-    type: 'SOFTWARE',
+    title: 'Davinci Endoloop',
+    type: 'Biomedical Engineering Internship Project',
     summary: 'A short description of the program, tool, or process you built.',
-    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+04',
+    image: '/images/Endoloop.png',
 
     content: [
       {
@@ -109,7 +111,7 @@ const projects = [
       {
         heading: 'Development',
         text: 'Explain how you built it.',
-        image: '/images/SoftwareScreenshot.png'
+        image: '/images/selfie.jpeg'
       },
       {
         heading: 'Results',
@@ -190,7 +192,13 @@ function ScreenContent() {
 
       <div className="screen-scroll">
         <section className="screen-hero">
-          <div className="eyebrow">Cornell Duffield Engineering - ECE/MechE</div>
+          <div className="eyebrow">
+            <img
+              src="/images/cornell.png"
+              alt="Cornell logo"
+              style={{ width: '70px', height: '70px', objectFit: 'contain', verticalAlign: 'middle', marginRight: '7px' }}
+            />
+            Cornell Duffield Engineering - ECE/MechE</div>
           <h1>Zachary Aaron</h1>
           <p className="hero-copy">
             Hi everyone! I built this website around a CAD model of my oscilloscope that I designed in Fusion for fun; this is a collection of some projects I've 
@@ -214,7 +222,7 @@ function ScreenContent() {
           <section className="screen-section">
             <div className="section-heading">
               <span>PROJECTS</span>
-              <span>06 ENTRIES</span>
+              <span>6 ENTRIES</span>
             </div>
             <div className="project-list">
               {projects.map((project) => (
@@ -256,12 +264,17 @@ function ScreenContent() {
                 <p>{section.text}</p>
 
                 {section.image && (
-                  <img
-                    className="project-content-image"
-                    src={section.image}
-                    alt={section.heading}
-                  />
-                )}
+                <img
+                  className="project-content-image"
+                  src={section.image}
+                  alt={section.heading}
+                  style={{
+                    width: section.imageWidth || '100%',
+                    height: section.imageHeight || 'auto',
+                    objectFit: 'contain'
+                  }}
+                />
+              )}
 
               </div>
             ))}
