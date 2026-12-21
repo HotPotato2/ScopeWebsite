@@ -1,10 +1,6 @@
 /**
  * OSCILLOSCOPE MODEL + SCREEN ALIGNMENT
  *
- * Start with MODEL_SOURCE = 'demo' so the app works immediately.
- * When you copy your Fusion OBJ/MTL export into public/models/scope/,
- * switch MODEL_SOURCE to 'obj' and update the paths below if needed.
- *
  * The screen position is in model-local coordinates, AFTER the imported
  * model has been centered and scaled so its longest dimension is 4.5 units.
  * For a Fusion model, you will likely need to adjust SCREEN.position,
@@ -27,20 +23,20 @@ export const MODEL_TARGET_SIZE = 4.5;
 
 export const SCREEN = {
   // Demo model values. Adjust these to match the screen on your Fusion model.
-  position: [-1.4, .75, -.04],
+  position: [-1.4, .77, -.06],
   rotationDegrees: [90, 270, 0],
-  htmlWidth: 640,
-  htmlHeight: 410,
+  htmlWidth: 1792,
+  htmlHeight: 1148,
   // Controls the apparent size of the HTML screen in the 3D scene.
   // Increase it to make the website larger; decrease it to make it smaller.
-  distanceFactor: 1.4,
+  distanceFactor: 0.5,
 };
 
 // Camera positions are relative to the centered model.
 export const CAMERA = {
-  startPosition: [5.4, 2.8, 6.4],
+  startPosition: [4.1, 2.8, 6.4],
   startTarget: [0, 0, 0],
-  focusOffset: [0, 0.12, 5.15],
-  minDistance: 3.2,
+  focusOffset: [-0.15, 0, 0],
+  minDistance: 2.4,
   maxDistance: 11,
 };

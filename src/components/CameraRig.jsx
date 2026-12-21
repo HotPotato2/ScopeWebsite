@@ -34,6 +34,7 @@ export default function CameraRig({ commandRef }) {
           target: rotatePoint(CAMERA.startTarget),
           position: rotatePoint(CAMERA.startPosition),
         };
+        
       }
     };
 
@@ -67,8 +68,8 @@ export default function CameraRig({ commandRef }) {
       target={CAMERA.startTarget}
       enablePan={false}
       enableDamping
-      dampingFactor={0.075}
-      rotateSpeed={0.62}
+      dampingFactor={0.1}
+      rotateSpeed={0.72}
       zoomSpeed={0.72}
       minDistance={CAMERA.minDistance}
       maxDistance={CAMERA.maxDistance}

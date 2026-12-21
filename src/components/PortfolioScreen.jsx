@@ -5,104 +5,176 @@ import { SCREEN } from '../config.js';
 const projects = [
   {
     number: '01',
-    title: 'Project name goes here',
-    type: 'MECHANICAL DESIGN / CAD',
-    summary: 'A short explanation of the engineering problem, your approach, and what you built.',
-    tags: ['Fusion 360', 'Prototyping', 'Testing'],
+    title: 'Mechanical Design Project',
+    type: 'MECHANICAL DESIGN',
+    summary: 'A short description of the project, what you made, and why you made it.',
+    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+01',
+    tags: ['CAD', 'Prototyping', 'Testing'],
   },
   {
     number: '02',
-    title: 'Another engineering project',
-    type: 'ELECTRONICS / PROGRAMMING',
-    summary: 'Describe the system, the technical decisions you made, and the result you achieved.',
-    tags: ['Circuits', 'Python', 'Analysis'],
+    title: 'Electronics Project',
+    type: 'ELECTRONICS',
+    summary: 'A short description of the circuit, the parts you used, and what it does.',
+    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+02',
+    tags: ['Arduino', 'Circuits', 'Soldering'],
   },
   {
     number: '03',
-    title: 'Research or team project',
-    type: 'RESEARCH / DESIGN TEAM',
-    summary: 'Explain your individual contribution and include a measurable outcome where possible.',
-    tags: ['Research', 'Teamwork', 'Design'],
+    title: 'Robotics Project',
+    type: 'ROBOTICS',
+    summary: 'A short description of the robot or system and the main challenge you solved.',
+    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+03',
+    tags: ['Controls', 'Motors', 'CAD'],
+  },
+  {
+    number: '04',
+    title: 'Software or Programming Project',
+    type: 'SOFTWARE',
+    summary: 'A short description of the program, tool, or process you built.',
+    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+04',
+    tags: ['Python', 'Data', 'Automation'],
+  },
+  {
+    number: '05',
+    title: 'Research Project',
+    type: 'RESEARCH',
+    summary: 'A short description of the question you explored and what you found.',
+    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+05',
+    tags: ['Research', 'Analysis', 'Writing'],
+  },
+  {
+    number: '06',
+    title: 'Personal Build',
+    type: 'PERSONAL PROJECT',
+    summary: 'A short description of something you built or experimented with on your own.',
+    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+06',
+    tags: ['Fabrication', 'Design', 'Testing'],
   },
 ];
 
 function ScreenContent() {
   const [activeTab, setActiveTab] = useState('WORK');
+  const [selectedProject, setSelectedProject] = useState(null);
+
+  function changeTab(tab) {
+    setActiveTab(tab);
+    setSelectedProject(null);
+  }
 
   return (
     <div className="screen-ui">
       <div className="screen-topline">
-        <span className="screen-brand"><span className="live-dot" /> FIELD / NOTES</span>
-        <span className="screen-index">ENGINEERING PORTFOLIO&nbsp;&nbsp;—&nbsp;&nbsp;001</span>
+        <span className="screen-brand">Projects</span>
+        <span className="screen-index">PORTFOLIO / 2026</span>
       </div>
 
       <div className="screen-scroll">
         <section className="screen-hero">
-          <div className="eyebrow">ENGINEERING STUDENT&nbsp; / &nbsp;2026</div>
-          <h1>YOUR NAME<span className="blue-period">.</span></h1>
-          <p className="hero-role">DESIGNING · BUILDING · TESTING</p>
-          <p className="hero-copy">I turn ideas into working systems through thoughtful design, hands-on experimentation, and iteration.</p>
-          <div className="hero-wave" aria-hidden="true">
-            <svg viewBox="0 0 640 72" preserveAspectRatio="none">
-              <defs>
-                <linearGradient id="waveLine" x1="0" x2="1">
-                  <stop offset="0" stopColor="#2878df" />
-                  <stop offset="1" stopColor="#72c5ff" />
-                </linearGradient>
-              </defs>
-              <path d="M0 36 H90 L108 36 L124 12 L141 60 L158 36 H220 L238 36 L255 21 L272 51 L290 36 H380 L397 36 L414 5 L432 67 L450 36 H520 L538 36 L555 23 L571 49 L589 36 H640" fill="none" stroke="url(#waveLine)" strokeWidth="2.5" />
-              <path d="M0 36 H640" stroke="#2a5f9b" strokeWidth="0.7" strokeDasharray="3 8" opacity="0.55" />
-            </svg>
-          </div>
+          <div className="eyebrow">ENGINEERING STUDENT / 2026</div>
+          <h1>Your Name</h1>
+          <p className="hero-copy">
+            I'm an engineering student who enjoys designing, building, and figuring out how things work.
+            This is a collection of projects I've worked on, from early ideas to finished builds.
+          </p>
         </section>
 
         <nav className="screen-tabs" aria-label="Portfolio sections">
           {['WORK', 'ABOUT', 'CONTACT'].map((tab) => (
-            <button key={tab} className={activeTab === tab ? 'screen-tab active' : 'screen-tab'} onClick={() => setActiveTab(tab)}>{tab}</button>
+            <button
+              key={tab}
+              className={activeTab === tab ? 'screen-tab active' : 'screen-tab'}
+              onClick={() => changeTab(tab)}
+            >
+              {tab}
+            </button>
           ))}
         </nav>
 
-        {activeTab === 'WORK' && (
+        {activeTab === 'WORK' && !selectedProject && (
           <section className="screen-section">
-            <div className="section-heading"><span>SELECTED WORK</span><span>03 ENTRIES</span></div>
-            {projects.map((project) => (
-              <article className="project-row" key={project.number}>
-                <div className="project-number">{project.number}</div>
-                <div className="project-main">
-                  <div className="project-type">{project.type}</div>
-                  <h2>{project.title}</h2>
-                  <p>{project.summary}</p>
-                  <div className="project-tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
-                </div>
-                <span className="project-arrow">↗</span>
-              </article>
-            ))}
+            <div className="section-heading">
+              <span>PROJECTS</span>
+              <span>06 ENTRIES</span>
+            </div>
+            <div className="project-list">
+              {projects.map((project) => (
+                <button
+                  className="project-row"
+                  key={project.number}
+                  onClick={() => setSelectedProject(project)}
+                >
+                  <img className="project-thumb" src={project.image} alt={`${project.title} placeholder`} />
+                  <span className="project-main">
+                    <span className="project-type">{project.type}</span>
+                    <span className="project-title">{project.title}</span>
+                    <span className="project-summary">{project.summary}</span>
+                  </span>
+                  <span className="project-arrow">›</span>
+                </button>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {activeTab === 'WORK' && selectedProject && (
+          <section className="screen-section project-detail">
+            <button className="back-button" onClick={() => setSelectedProject(null)}>
+              ← Back to projects
+            </button>
+            <div className="section-heading">
+              <span>PROJECT {selectedProject.number}</span>
+              <span>{selectedProject.type}</span>
+            </div>
+            <h2>{selectedProject.title}</h2>
+            <img className="detail-image" src={selectedProject.image} alt={`${selectedProject.title} placeholder`} />
+            <p>{selectedProject.summary}</p>
+            <h3>About this project</h3>
+            <p>
+              Add a few sentences about the goal of this project, how you approached it, and what the finished result does.
+            </p>
+            <h3>What I worked on</h3>
+            <p>
+              Describe your part in the project, the tools or materials you used, and anything you learned along the way.
+            </p>
+            <div className="project-tags">
+              {selectedProject.tags.map((tag) => <span key={tag}>{tag}</span>)}
+            </div>
           </section>
         )}
 
         {activeTab === 'ABOUT' && (
           <section className="screen-section text-section">
-            <div className="section-heading"><span>ABOUT</span><span>PROFILE / 001</span></div>
-            <h2>Curious by design.</h2>
-            <p>I'm an engineering student interested in the space between analysis and making: understanding how systems work, designing solutions, and validating them through experiments.</p>
+            <div className="section-heading"><span>ABOUT</span><span>PROFILE</span></div>
+            <h2>A little about me</h2>
+            <p>
+              Write a short introduction here. You can talk about what you study, what interests you,
+              and the kinds of problems or projects you like working on.
+            </p>
             <div className="about-grid">
-              <div><span>FOCUS</span><strong>Product design<br/>Mechatronics<br/>Prototyping</strong></div>
-              <div><span>TOOLS</span><strong>Fusion 360<br/>MATLAB / Python<br/>Lab equipment</strong></div>
+              <div><span>INTERESTS</span><strong>Product design<br />Robotics<br />Prototyping</strong></div>
+              <div><span>TOOLS</span><strong>CAD software<br />Python / Arduino<br />Workshop tools</strong></div>
             </div>
           </section>
         )}
 
         {activeTab === 'CONTACT' && (
           <section className="screen-section text-section">
-            <div className="section-heading"><span>CONTACT</span><span>OPEN CHANNEL</span></div>
-            <h2>Let's build something.</h2>
-            <p>For engineering opportunities, collaborations, or questions about a project, get in touch.</p>
-            <a className="contact-link" href="mailto:hello@example.com">hello@example.com <span>↗</span></a>
-            <div className="contact-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a></div>
+            <div className="section-heading"><span>CONTACT</span><span>GET IN TOUCH</span></div>
+            <h2>Contact</h2>
+            <p>For questions, opportunities, or collaborations, send me an email.</p>
+            <a className="contact-link" href="mailto:hello@example.com">hello@example.com ↗</a>
+            <div className="contact-links">
+              <a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB</a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN</a>
+            </div>
           </section>
         )}
 
-        <footer className="screen-footer"><span>DESIGNED / BUILT / DOCUMENTED</span><span>© 2026 YOUR NAME</span></footer>
+        <footer className="screen-footer">
+          <span>MADE BY YOUR NAME</span>
+          <span>© 2026</span>
+        </footer>
       </div>
     </div>
   );
