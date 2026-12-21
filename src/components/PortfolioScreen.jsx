@@ -5,18 +5,18 @@ import { SCREEN } from '../config.js';
 const projects = [
   {
     number: '01',
-    title: 'Mechanical Design Project',
+    title: 'Volumetric Display; Creates 3D Images',
     type: 'MECHANICAL DESIGN',
-    summary: 'A short description of the project, what you made, and why you made it.',
-    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+01',
+    summary: 'Over a couple weeks, I prototyped and built an ESP32-controlled volumetric display prototype using a rotating LED matrix, see some of the process and CAD files inside.',
+    image: '/images/VDisplayIRL.jpeg',
     tags: ['CAD', 'Prototyping', 'Testing'],
   },
   {
     number: '02',
-    title: 'Electronics Project',
+    title: 'Low Profile System for ACDF',
     type: 'ELECTRONICS',
     summary: 'A short description of the circuit, the parts you used, and what it does.',
-    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+02',
+    image: '/images/ACDFCover.png',
     tags: ['Arduino', 'Circuits', 'Soldering'],
   },
   {
@@ -74,8 +74,8 @@ function ScreenContent() {
           <div className="eyebrow">Cornell Duffield Engineering - ECE/MechE</div>
           <h1>Zachary Aaron</h1>
           <p className="hero-copy">
-            Hi everyone! I made this website from a CAD model of my oscilliscope I designed myself over a couple of hours, this is a collection of some projects I've 
-            worked on over the past couple years. Currently working on some more interesting projects!
+            Hi everyone! I built this website around a CAD model of my oscilloscope that I designed in Fusion for fun; this is a collection of some projects I've 
+            worked on over the past couple years. Currently working on some more interesting projects! <b>Click on them to learn more.</b>
           </p>
         </section>
 

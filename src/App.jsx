@@ -93,7 +93,7 @@ function HudHeader({ rightText }) {
     <header className="hud-header">
       <a className="wordmark" href="#top" aria-label="Portfolio home">
         <span>
-          Zachary's Engineering Portfolio Website!s
+          Zachary's Engineering Portfolio Website!
         </span>
       </a>
       {rightText ? <span className="hud-header-right">{rightText}</span> : null}
