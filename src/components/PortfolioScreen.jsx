@@ -6,7 +6,7 @@ const projects = [
   {
     number: '01',
     title: 'Volumetric Display; Creates 3D Images',
-    type: 'MECHANICAL DESIGN',
+    type: 'Mechatronics Project',
     summary: 'Over a couple weeks, I prototyped and built an ESP32-controlled volumetric display prototype using a rotating LED matrix, see some of the process and CAD files inside.',
     image: '/images/VDisplayIRL.jpeg',
     tags: ['CAD', 'Prototyping', 'Testing'],
@@ -14,14 +14,14 @@ const projects = [
   {
     number: '02',
     title: 'Low Profile System for ACDF',
-    type: 'ELECTRONICS',
-    summary: 'A short description of the circuit, the parts you used, and what it does.',
+    type: 'Biomedical Engineering Internship Project',
+    summary: 'I worked with spine surgeons to identify challenges with accessing certain levels of the cervical spine during ACDF procedures and designed thinner, more accessible plates to make implantation easier without compromising stability.',
     image: '/images/ACDFCover.png',
     tags: ['Arduino', 'Circuits', 'Soldering'],
   },
   {
     number: '03',
-    title: 'Robotics Project',
+    title: "Chua's Circuit",
     type: 'ROBOTICS',
     summary: 'A short description of the robot or system and the main challenge you solved.',
     image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+03',
@@ -131,7 +131,15 @@ function ScreenContent() {
             <p>{selectedProject.summary}</p>
             <h3>About this project</h3>
             <p>
-              Add a few sentences about the goal of this project, how you approached it, and what the finished result does.
+              Over my internship at Mount Sinai’s BioDesign Engineering Lab, I was tasked with speaking with surgeons to identify areas of unmet clinical need and opportunities to improve existing medical devices. One case that stood out to me involved Anterior Cervical Discectomy and Fusion (ACDF), a procedure used to treat conditions such as degenerative disc disease, spinal stenosis, and cervical radiculopathy.
+
+During conversations with spine surgeons, I learned that although ACDF is commonly performed in the middle of the cervical spine, operating at the upper and lower cervical levels can be particularly challenging. At these levels, surrounding anatomy, such as the mandible and sternum, can obstruct the surgeon’s view and limit access to the vertebrae. This makes it difficult to properly position and secure traditional anterior cervical plates, particularly in patients with short necks, barrel chests, or severe cervical lordosis.
+
+Existing solutions, including low-profile and zero-profile implants, can make insertion easier by reducing the amount of space needed for instrumentation. However, these devices often rely on fewer fixation points, potentially compromising stability compared to traditional four-screw plates. This presented an opportunity to develop a hybrid implant that combined the accessibility of low-profile systems with the stability of a traditional cervical plate.
+
+I worked on designing ACDF plates specifically for difficult-to-access cervical levels, including C2–C3 and C6–T1. My work involved determining the overall plate geometry and optimizing screw trajectories and insertion angles to accommodate the anatomical limitations surgeons encounter at these levels. I also collaborated with spine surgeons to refine the designs, focusing on making the implants thinner and easier to position and install using standard surgical instruments.
+
+The goal of the project was to develop a plate that would allow surgeons to maintain stable fixation while improving accessibility at the upper and lower cervical spine, ultimately making technically challenging ACDF procedures easier to perform.
             </p>
             <h3>What I worked on</h3>
             <p>
