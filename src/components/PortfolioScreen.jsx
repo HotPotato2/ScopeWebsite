@@ -82,13 +82,21 @@ const projects = [
         heading: 'Mechanical Design',
         text: 'Describe the mechanical design.',
         image: `/images/ChuaDesk.png`,
-        imageWidth: '60%',
+        imageWidth: '50%',
         imageHeight: '800px'
       },
       {
-        heading: 'Testing',
-        text: 'Describe your testing process.',
-        image: `/images/RobotTesting.png`
+        heading: 'Some good images of the double-scroll attractor',
+        image: `/images/Chua1.jpg`,
+        imageWidth: '60%'
+      },
+      {
+        image: `/images/Chua2.jpg`,
+        imageWidth: '60%'
+      },
+      {
+        image: `/images/Chua3.jpg`,
+        imageWidth: '60%'
       }
     ],
 
