@@ -314,7 +314,7 @@ function ScreenContent() {
 
         <footer className="screen-footer">
           <span>Made by Zachary Aaron (with help from Claude)</span>
-          <span>© 2026</span>
+          <span></span>
         </footer>
       </div>
     </div>
