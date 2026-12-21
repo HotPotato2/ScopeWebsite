@@ -69,20 +69,20 @@ const projects = [
 
   {
     number: '03',
-    title: 'Robotics Project',
-    type: 'ROBOTICS',
-    summary: 'A short description of the robot or system and the main challenge you solved.',
-    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+03',
+    title: "Chua's Circuit",
+    type: 'Playing Around With Electronics',
+    summary: 'I built a working Chua’s circuit from scratch, exploring how a simple arrangement of electronic components can produce complex, seemingly random behavior',
+    image: '/images/ChuaCover.png',
 
     content: [
       {
         heading: 'Overview',
-        text: 'Describe your robotics project here.'
+        text: 'In a world full of unpredictable events, the idea that computers are unable to produce random numbers always felt so alien to me. When I took a cybersecurity class during my senior year of high school and worked on encryption algorithms, the topic of computer randomness in the context of cryptography became incredibly important. I remember being blown away that companies like Cloudflare use pictures of a wall of lava lamps as a starting point for creating secure encryption keys for their clients. Later, as I realized I wanted to learn about and build electronics, a first project that seemed interesting to me was building a circuit that generates complex and unpredictable outputs despite being built from completely deterministic components. Wanting to see complex behavior emerge from simple hardware, I set out to build and completely understand Chua’s circuit, a simple deterministic chaos generator, with the added bonus of a cool pattern visible on my scope. I got a copy of The Art of Electronics shortly thereafter and started reading through the relevant sections, hoping to avoid following any sort of tutorials and instead understand how the circuit works as I built it. As one of my first electronics projects, my first challenge was translating the schematic into a working breadboard circuit. I had to learn how to read the pinout diagrams for the opamps and understand how to avoid frying them. I learned that troubleshooting is a process of narrowing things down and that instead of changing several things at once, it is much more useful to check each connection with a multimeter and really understand what each part should be doing. More generally, I learned so much about how to look at a wider circuit in discrete components and predict how each section is supposed to behave. Eventually, seeing the circuit produce the chaotic patterns Id been reading about made the troubleshooting worthwhile, and that process taught me so much about what I love about engineering.'
       },
       {
         heading: 'Mechanical Design',
         text: 'Describe the mechanical design.',
-        image: '/images/RobotCAD.png'
+        image: '/images/ChuaDesk.png'
       },
       {
         heading: 'Testing',
@@ -249,22 +249,22 @@ function ScreenContent() {
             <img className="detail-image" src={selectedProject.image} alt={`${selectedProject.title} placeholder`} />
             <p>{selectedProject.summary}</p>
             {selectedProject.content.map((section, index) => (
-  <div className="project-content-section" key={index}>
+              <div className="project-content-section" key={index}>
 
-    <h3>{section.heading}</h3>
+                <h3>{section.heading}</h3>
 
-    <p>{section.text}</p>
+                <p>{section.text}</p>
 
-    {section.image && (
-      <img
-        className="project-content-image"
-        src={section.image}
-        alt={section.heading}
-      />
-    )}
+                {section.image && (
+                  <img
+                    className="project-content-image"
+                    src={section.image}
+                    alt={section.heading}
+                  />
+                )}
 
-  </div>
-))}
+              </div>
+            ))}
             <div className="project-tags">
               {selectedProject.tags.map((tag) => <span key={tag}>{tag}</span>)}
             </div>
@@ -300,7 +300,7 @@ function ScreenContent() {
         )}
 
         <footer className="screen-footer">
-          <span>MADE BY YOUR NAME</span>
+          <span>Made by Zachary Aaron (with help from Claude)</span>
           <span>© 2026</span>
         </footer>
       </div>
