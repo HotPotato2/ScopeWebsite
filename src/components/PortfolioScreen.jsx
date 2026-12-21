@@ -194,7 +194,7 @@ function ScreenContent() {
         <section className="screen-hero">
           <div className="eyebrow">
             <img
-              src="${BASE}/images/cornell.png"
+              src={`${BASE}/images/cornell.png`}
               alt="Cornell logo"
               style={{ width: '70px', height: '70px', objectFit: 'contain', verticalAlign: 'middle', marginRight: '7px' }}
             />
