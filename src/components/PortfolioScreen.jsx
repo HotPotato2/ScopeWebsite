@@ -288,8 +288,47 @@ function ScreenContent() {
             <div className="section-heading"><span>ABOUT</span><span>PROFILE</span></div>
             <h2>A little about me</h2>
             <p>
-              Write a short introduction here. You can talk about what you study, what interests you,
-              and the kinds of problems or projects you like working on.
+              I'm an engineering student at Cornell who loves building things, figuring out how stuff works, and getting way too invested in random projects. 
+              Outside of engineering, I'm pretty much always climbing. I've been climbing for years, competing in USA Climbing youth events, and spending a lot of time at the gym. I also love introducing 
+              other people to the sport and helping beginners find their footing (literally!).
+            </p>
+            <img
+              src={`/images/Climbing.png`}
+              alt="Climbing Pic"
+              style={{ width: '200px', height: '240px', objectFit: 'cover', verticalAlign: 'middle', marginRight: '30px' }}
+            />
+            <p>
+              I've organized and led STEM outreach initiatives across NYC and internationally,
+              working with schools, museums, and community organizations to introduce students
+              to engineering, robotics, and design.
+            </p>
+            <p>
+            <ul>
+              <li>
+                <strong>Elementary School Workshops:  </strong>
+                I reconnected with my former elementary school teachers to lead classroom
+                demonstrations introducing students to sensors, motors, and basic robotics.
+              </li>
+
+              <li>
+                <strong>New York Hall of Science:  </strong>
+                Had a great time working with museum staff to develop and run an engineering
+                activity for family STEM days, where I engaged hundreds of children in hands-on
+                STEM exploration.
+              </li>
+
+              <li>
+                <strong>International CAD Education:  </strong>
+                Developed and taught a 10-week CAD course for students in the Philippines,
+                introducing 3D modeling and guiding students through their own design projects.
+              </li>
+
+              <li> 
+                <strong>Puerto Rico Robotics Mentorship:     </strong>
+                Held weekly meetings with a robotics team in Puerto Rico, providing guidance
+                on team organization, management, and collaboration.
+              </li>
+            </ul>
             </p>
             <div className="about-grid">
               <div><span>INTERESTS</span><strong>Product design<br />Robotics<br />Prototyping</strong></div>
@@ -302,11 +341,10 @@ function ScreenContent() {
           <section className="screen-section text-section">
             <div className="section-heading"><span>CONTACT</span><span>GET IN TOUCH</span></div>
             <h2>Contact</h2>
-            <p>For questions, opportunities, or collaborations, send me an email.</p>
-            <a className="contact-link" href="mailto:hello@example.com">hello@example.com ↗</a>
+            <p>For questions, opportunities, or collaborations, please send me an email!</p>
+            <a className="contact-link" href="mailto:zacharyaa23@gmail.com">zacharyaa23@gmail.com ↗</a>
             <div className="contact-links">
-              <a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB</a>
-              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN</a>
+              <a href="https://www.linkedin.com/" target="zachary-aaron-57945332a" rel="noreferrer">LINKEDIN</a>
             </div>
           </section>
         )}

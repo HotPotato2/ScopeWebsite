@@ -215,10 +215,12 @@ SCREEN STUFFSSS
 }
 
 .project-detail p, .text-section > p {
-  max-width: 900px;
+  max-width: 1400px;
   color: #333;
   font-size: 17px;
   line-height: 1.65;
+  margin-bottom: 15px;
+  
 }
 
 .project-detail h3 { margin: 24px 0 8px; color: #243d60; font-size: 21px; }
