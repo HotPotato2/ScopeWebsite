@@ -8,9 +8,11 @@
  */
 export const MODEL_SOURCE = 'obj'; // 'demo' or 'obj'
 
+const BASE = import.meta.env.BASE_URL;
+
 export const MODEL_FILES = {
-  obj: '/models/scope/oscilloscope.obj',
-  mtl: '/models/scope/oscilloscope.mtl',
+  obj: `${BASE}models/scope/oscilloscope.obj`,
+  mtl: `${BASE}models/scope/oscilloscope.mtl`,
 };
 
 // Rotation applied to the complete model, in degrees [x, y, z].
