@@ -65,17 +65,17 @@ function ScreenContent() {
   return (
     <div className="screen-ui">
       <div className="screen-topline">
-        <span className="screen-brand">Projects</span>
-        <span className="screen-index">PORTFOLIO / 2026</span>
+        <span className="screen-brand">A Simple Engineering Portfolio - Zachary Aaron</span>
+        <span className="screen-index">Last Updated December 2026ish</span>
       </div>
 
       <div className="screen-scroll">
         <section className="screen-hero">
-          <div className="eyebrow">ENGINEERING STUDENT / 2026</div>
-          <h1>Your Name</h1>
+          <div className="eyebrow">Cornell Duffield Engineering - ECE/MechE</div>
+          <h1>Zachary Aaron</h1>
           <p className="hero-copy">
-            I'm an engineering student who enjoys designing, building, and figuring out how things work.
-            This is a collection of projects I've worked on, from early ideas to finished builds.
+            Hi everyone! I made this website from a CAD model of my oscilliscope I designed myself over a couple of hours, this is a collection of some projects I've 
+            worked on over the past couple years. Currently working on some more interesting projects!
           </p>
         </section>
 

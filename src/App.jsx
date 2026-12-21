@@ -41,7 +41,7 @@ function FloorAndShadow() {
     <>
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, FLOOR_Y, 0]} receiveShadow>
         <planeGeometry args={[200, 200]} />
-        <meshStandardMaterial color="#ffffff" roughness={0.82} metalness={0.1} />
+        <meshStandardMaterial color="#363636" roughness={0.82} metalness={0.1} />
       </mesh>
       <ContactShadows
         position={[0, SHADOW_Y, 0]}
@@ -72,7 +72,7 @@ function Scene({ cameraCommandRef }) {
       gl={{ antialias: true, alpha: false, powerPreference: 'high-performance' }}
       onCreated={handleCanvasCreated}
     >
-      <color attach="background" args={['#ffffff']} />
+      <color attach="background" args={['#747474']} />
       <LightingSetup />
 
       <group rotation={rotation}>
