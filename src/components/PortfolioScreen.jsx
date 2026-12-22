@@ -67,7 +67,7 @@ const projects = [
         image: `/images/VDisplayIRL.jpeg`
       },
       {
-        heading: 'Video of First Static Image',
+        heading: 'Video of First Static Image (click)',
         media: [
           {
             type: "video",
@@ -160,7 +160,7 @@ const projects = [
         ]
       },
       {
-        heading: "Final Video I made using Fusion animation for BioDesign's intern demo day!",
+        heading: "Final Video I made using Fusion animation for BioDesign's intern demo day! (click)",
         media: [
           {
             type: "video",
@@ -329,7 +329,7 @@ const projects = [
       },
       
       {
-        heading: 'Video of Fire Reaction',
+        heading: 'Video of Fire Reaction (click)',
         text: 'In practice, the robot carried a damp cloth and autonomously navigated through a maze, using distance sensors underneath to detect walls and obstacles and wheel encoders to track its movement and build an internal map of the maze. Once it had mapped out its surroundings, it searched for fires placed throughout the maze and used the damp cloth to extinguish them. The goal was to have the robot complete the entire process on its own, from navigating and mapping an unfamiliar environment to locating and putting out each fire. This is a short clip of how the robot put out a fire, I could not find videos of the maze.',
         media: [
           {
