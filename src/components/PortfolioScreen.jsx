@@ -12,17 +12,34 @@ const projects = [
     content: [
       {
         heading: 'Overview',
-        text: 'I designed and built an ESP32-controlled volumetric display using a rotating LED matrix.'
+        text: 'A volumetric display is a type of display that creates the illusion of a 3D image by projecting light at different positions in physical space, rather than displaying everything on a flat screen. For this project, I built a spinning LED display using an 8x8 LED matrix, motors, and a slip ring. By rotating the matrix at high speeds and using an ESP32 to precisely control when each LED flashes, I could display different slices of an image as the matrix moved through space. When timed correctly, these flashes combine to create the appearance of a three-dimensional image floating in the air, even though the display itself is just a single two-dimensional LED matrix.'
       },
       {
-        heading: 'CAD and Mechanical Design',
-        text: 'Describe how you designed the mechanical assembly and developed the CAD model.sads',
-        image: `/images/VDisplayCAD.png`
+        heading: 'First Prototype and some parts',
+        text: 'The CAD model of my first prototype that completely fell apart when I tried to spin it. Realized I had to redesign everything with better tolerance, add a top support with bearings, and add a mechanism to tighten the pulley belt.',
+        mediaColumns: 3,
+        media: [
+          {
+            type: 'image',
+            src: '/images/VDisplayV1.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/VDisplayV1IRL.jpeg',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/StabilityRing.png',
+            width: '100%', 
+          }
+        ]
       },
       {
-        heading: 'Electronics and Programming',
+        heading: 'Most Recent Prototype',
         text: 'Describe the electronics, wiring, and programming.',
-        image: `/images/VDisplayElectronics.png`
+        image: `/images/VDisplayAssembly.png`
       },
       {
         heading: 'Final Result',
@@ -469,7 +486,6 @@ function ScreenContent() {
 
         {activeTab === 'CONTACT' && (
           <section className="screen-section text-section">
-            <div className="section-heading"><span>CONTACT</span><span>GET IN TOUCH</span></div>
             <h2>Contact</h2>
             <p>For questions, opportunities, or collaborations, please send me an email!</p>
             <a className="contact-link" href="mailto:zacharyaa23@gmail.com">zacharyaa23@gmail.com ↗</a>
@@ -481,7 +497,6 @@ function ScreenContent() {
 
         {activeTab === 'RECOMMENDATION LETTER' && (
           <section className="screen-section text-section">
-            <div className="section-heading"><span>RECOMMENDATION LETTER</span><span></span></div>
             <h2>Recommendation Letter</h2>
             <p>From my first internship!</p>
             <img
