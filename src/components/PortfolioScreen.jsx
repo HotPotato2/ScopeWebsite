@@ -37,14 +37,25 @@ const projects = [
         ]
       },
       {
-        heading: 'Most Recent Prototype',
-        text: 'Describe the electronics, wiring, and programming.',
+        heading: 'Most Recent CAD Prototype',
+        text: "Going into this project, I had no prior experience with C++, so a big part of the process was teaching myself how to program the ESP32 and communicate with the LED matrices. I used VSCode with PlatformIO for all of the programming. Before jumping straight into the volumetric display, I decided to start using a couple of joysticks to program the classic game Snake onto one of the LED matrices. This ended up being a great way to learn the language and understanding how the matrix worked. One of the biggest problems I ran into was figuring out why the LED matrices weren't consistently responding to the ESP32. After a lot of troubleshooting, I eventually realized that the matrices and ESP32 needed to share a common ground. Without it, the signals were unreliable, which caused all sorts of problems that took me a while to track down. I ended up soldering the wires together to make the connections more reliable. Since the initial prototype, I've made several mechanical improvements as well. I added bearings to the top and bottom sections of the assembly to reduce friction and make the rotation smoother and quieter. I also redesigned the mounting brackets to better secure the motors, electronics, and other components. Each iteration involved a lot of testing and small adjustments, since even minor issues with vibration, alignment, or wiring became much more noticeable once everything was spinning. Getting to the latest prototype meant learning both the programming and mechanical sides of the project as I went.",
         image: `/images/VDisplayAssembly.png`
       },
       {
-        heading: 'Final Result',
+        heading: 'Most Recent Assembly',
         text: 'Describe how the finished prototype worked.',
         image: `/images/VDisplayIRL.jpeg`
+      },
+      {
+        heading: 'Video of First Static Image',
+        text: 'Describe how the finished prototype worked.',
+        media: [
+          {
+            type: "video",
+            src: "/videos/VDisplay.mp4",
+            width: "100%"
+          }
+        ]
       }
     ],
 
