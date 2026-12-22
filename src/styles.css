@@ -51,7 +51,7 @@ button { cursor: pointer; }
 .system-status i { width: 6px; height: 6px; display: inline-block; border-radius: 50%; background: #5bdbaf; box-shadow: 0 0 10px #36cf9d; }
 
 .camera-controls { position: absolute; z-index: 12; top: 86px; right: 3px; display: flex; gap: 8px; }
-.control-button { min-height: 57px; padding: 0 29px; color: #ffffff; background: rgba(0, 0, 0, 1); border: 1px solid rgba(255, 255, 255, 1); border-radius: 0px; font: 9px var(--mono); letter-spacing: 0.11em; transition: background .18s ease, border-color .18s ease, color .18s ease; backdrop-filter: blur(10px); }
+.control-button { min-height: 60px; padding: 0 10px; color: #ffffff; background: rgba(0, 0, 0, 1); border: 1px solid rgba(255, 255, 255, 1); border-radius: 0px; font: 12px var(--mono); letter-spacing: 0.11em; transition: background .18s ease, border-color .18s ease, color .18s ease; backdrop-filter: blur(10px); }
 .control-button:hover { color: #f0f7ff; border-color: rgba(255, 255, 255, 0.65); background: rgb(0, 0, 0); }
 .control-button.primary { color: #ffffff; border-color: rgb(221, 255, 0); background: rgba(0, 0, 0, 1); }
 .button-crosshair { margin-right: 6px; color: #80bdff; font-size: 14px; vertical-align: -1px; }

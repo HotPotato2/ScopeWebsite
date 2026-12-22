@@ -284,7 +284,9 @@ function ScreenContent() {
               style={{ width: '70px', height: '70px', objectFit: 'contain', verticalAlign: 'middle', marginRight: '7px' }}
             />
             Cornell Duffield Engineering - ECE/MechE</div>
-          <h1>Zachary Aaron</h1>
+          <h1>Zachary Aaron
+          </h1>
+          
           <p className="hero-copy">
             Hi everyone! I built this website around a CAD model of my oscilloscope that I designed in Fusion for fun; this is a collection of some projects I've 
             worked on over the past couple years. Currently working on some more interesting projects! <b>Click on them to learn more.</b>
@@ -472,7 +474,7 @@ function ScreenContent() {
             <p>For questions, opportunities, or collaborations, please send me an email!</p>
             <a className="contact-link" href="mailto:zacharyaa23@gmail.com">zacharyaa23@gmail.com ↗</a>
             <div className="contact-links">
-              <a href="https://www.linkedin.com/" target="zachary-aaron-57945332a" rel="noreferrer">LINKEDIN</a>
+              <a href="https://www.linkedin.com/in/zachary-aaron-57945332a/" rel="noreferrer">LINKEDIN</a>
             </div>
           </section>
         )}
