@@ -38,7 +38,7 @@ const projects = [
       },
       {
         heading: 'Most Recent CAD Prototype',
-        text: "Going into this project, I had no prior experience with C++, so a big part of the process was teaching myself how to program the ESP32 and communicate with the LED matrices. I used VSCode with PlatformIO for all of the programming. Before jumping straight into the volumetric display, I decided to start using a couple of joysticks to program the classic game Snake onto one of the LED matrices. This ended up being a great way to learn the language and understanding how the matrix worked. One of the biggest problems I ran into was figuring out why the LED matrices weren't consistently responding to the ESP32. After a lot of troubleshooting, I eventually realized that the matrices and ESP32 needed to share a common ground. Without it, the signals were unreliable, which caused all sorts of problems that took me a while to track down. I ended up soldering the wires together to make the connections more reliable. Since the initial prototype, I've made several mechanical improvements as well. I added bearings to the top and bottom sections of the assembly to reduce friction and make the rotation smoother and quieter. I also redesigned the mounting brackets to better secure the motors, electronics, and other components. Each iteration involved a lot of testing and small adjustments, since even minor issues with vibration, alignment, or wiring became much more noticeable once everything was spinning. Getting to the latest prototype meant learning both the programming and mechanical sides of the project as I went.",
+        text: "Going into this project, I had no prior experience with C++, so a big part of the process was teaching myself how to program the ESP32 and communicate with the LED matrices. I used VSCode with PlatformIO for all of the programming. Before jumping straight into the volumetric display, I decided to start using a couple of joysticks to program the classic game Snake onto one of the LED matrices. This ended up being a great way to learn the language and understanding how the matrix worked. One of the biggest problems I ran into was figuring out why the LED matrices weren't consistently responding to the ESP32. After a lot of troubleshooting, I eventually realized that the matrices and ESP32 needed to share a common ground. Without it, the signals were unreliable, which caused all sorts of problems that took me a while to track down. I ended up soldering the wires together to make the connections more reliable. Since the initial prototype, I've made several mechanical improvements as well. I added bearings to the top and bottom sections of the assembly to reduce friction and make the rotation smoother and quieter. I also redesigned the mounting brackets to better secure the motors, electronics, and other components. Each iteration involved a lot of testing and small adjustments, since even minor issues with vibration, alignment, or wiring became much more noticeable once everything was spinning.",
         image: `/images/VDisplayAssembly.png`
       },
       {
@@ -78,7 +78,7 @@ const projects = [
       }
     ],
 
-    tags: ['CAD', 'Prototyping', 'Testing']
+    tags: ['']
   },
 
   {
@@ -171,7 +171,7 @@ const projects = [
       }
     ],
 
-    tags: ['CAD', 'Biomedical Design', 'Research']
+    tags: ['']
   },
 
   {
@@ -225,85 +225,124 @@ const projects = [
       },
     ],
 
-    tags: ['Controls', 'Motors', 'CAD']
+    tags: ['']
   },
 
   {
     number: '04',
-    title: 'Davinci Endoloop',
+    title: 'Davinci Endoloop & Periscope Testing Kit',
     type: 'Biomedical Engineering Internship Project',
-    summary: 'A short description of the program, tool, or process you built.',
-    image: `/images/Endoloop.png`,
+    summary: 'I designed an endoloop compatible with the DaVinci surgery robot, and a testing kit for a hematoma drainage device',
+    image: `/images/Endoloop2.png`,
 
     content: [
       {
-        heading: 'Overview',
-        text: 'Describe your software project.'
+        heading: 'Periscope Testing Kit',
+        text: "I helped another engineer by making a testing kit for a device called the Periscope Access Port, which is designed to make removing blood clots from around the brain less invasive. These blood clots, called subdural hematomas, can put pressure on the brain and need to be removed. Traditionally, surgeons either make a relatively large opening in the skull or use a smaller hole and try to remove the clot through it. The challenge with the smaller approach is that it can be difficult to reach and completely remove the blood clot. The Periscope was designed to solve this problem by giving surgeons a way to insert multiple instruments through a small opening in the skull and maneuver them along its inner surface. I was tasked with designing and building a testing kit that would allow the engineer to experiment with the device.",
+        mediaColumns: 3,
+        media: [
+          {
+            type: 'image',
+            src: '/images/PrintedBrain.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/PrintedPelvis.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/PeriscopeIRL.jpeg',
+            width: '100%', 
+          }
+        ]
       },
       {
         heading: 'Development',
-        text: 'Explain how you built it.',
-        image: `/images/selfie.jpeg`
+        text: 'Some more pictures of the files I designed for the Testing kit',
+        mediaColumns: 3,
+        media: [
+          {
+            type: 'image',
+            src: '/images/PeriscopeCAD.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/PeriscopeBore.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/PeriscopeCavity.png',
+            width: '100%', 
+          }
+        ]
       },
       {
-        heading: 'Results',
-        text: 'Explain what the software accomplishes.'
+        heading: 'Da Vinci Endoloop',
+        text: "One of the projects that got me interested in medical device design started while I was scrubbed in on a surgery, standing right beside the patient and watching the Da Vinci surgical robot's camera feed as a surgeon performed a gallbladder removal. Before removing the gallbladder, the surgeon needed to tie off several blood vessels to prevent internal bleeding. Normally, this would be done using a device called an endoloop, which uses a pre-tied suture and slip knot to secure blood vessels. However, the Da Vinci robot didn't have a compatible endoloop and instead relied on a plastic clip applicator. I watched as the surgeon struggled to secure one of the larger blood vessels with the clips, and started thinking about whether I could design an endoloop that worked directly with the robotic instrument. I began designing a small prototype that could attach to the robot's clamp, fit through its quarter-inch instrument tube, and be controlled externally by the surgeon. The next morning, I printed my first prototype at the workshop and used an extra Da Vinci instrument arm to check the sizing and fit. I then started practicing with it on model human tissue to see how the loop would deploy and tighten in practice. Over the following weeks, I went through several rounds of prototyping and adjustments, refining the mechanism and figuring out how to make it work reliably with the robotic arm. Eventually, I returned to the same surgeon and tested the design using the actual laparoscopic surgical robot.",
+        mediaColumns: 2,
+        media: [
+          {
+            type: 'image',
+            src: `/images/Endoloop.png`,
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: `/images/EndoloopModel.png`,
+            width: '100%', 
+          }
+        ]
       }
     ],
 
-    tags: ['Python', 'Data', 'Automation']
+    tags: ['']
   },
 
   {
     number: '05',
-    title: 'Research Project',
-    type: 'RESEARCH',
-    summary: 'A short description of the question you explored and what you found.',
-    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+05',
+    title: 'Fire-Seeking Robot',
+    type: 'Quick Summer Project',
+    summary: 'As a part of a short summer program a couple years ago, I made a (pretty basic) robot that goes around a maze looking for fire, and uses a large paddle to put out the fire',
+    image: `/images/FireCAD.png`,
 
     content: [
       {
         heading: 'Background',
-        text: 'Describe the research question.'
+        text: 'Describe the research question.',
+        mediaColumns: 2,
+        media: [
+          {
+            type: 'image',
+            src: `/images/FireCADSide.jpg`,
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: `/images/FireBottom.jpeg`,
+            width: '100%', 
+          }
+        ]
       },
+      
       {
-        heading: 'Methodology',
-        text: 'Explain your research process.'
-      },
-      {
-        heading: 'Findings',
-        text: 'Describe your findings.'
+        heading: 'Video of Fire Reaction',
+        text: 'Describe your findings.',
+        media: [
+          {
+            type: 'video',
+            src: `/videos/FireRobot.mp4`,
+            width: '100%', 
+          },
+        ]
       }
     ],
 
-    tags: ['Research', 'Analysis', 'Writing']
+    tags: ['']
   },
-
-  {
-    number: '06',
-    title: 'Personal Build',
-    type: 'PERSONAL PROJECT',
-    summary: 'A short description of something you built or experimented with on your own.',
-    image: 'https://placehold.co/180x130/e5e7e4/4b5563?text=Project+06',
-
-    content: [
-      {
-        heading: 'Overview',
-        text: 'Describe your personal build.'
-      },
-      {
-        heading: 'Build Process',
-        text: 'Explain how you made it.',
-        image: `/images/PersonalBuild.png`
-      },
-      {
-        heading: 'Final Result',
-        text: 'Show what you accomplished.'
-      }
-    ],
-
-    tags: ['Fabrication', 'Design', 'Testing']
-  }
 ];
 
 function ScreenContent() {
@@ -336,7 +375,7 @@ function ScreenContent() {
           
           <p className="hero-copy">
             Hi everyone! I built this website around a CAD model of my oscilloscope that I designed in Fusion for fun; this is a collection of some projects I've 
-            worked on over the past couple years. Currently working on some more interesting projects! <b>Click on them to learn more.</b>
+            worked on over the past couple years. <b>Click on them to learn more.</b>
           </p>
         </section>
 
@@ -356,7 +395,7 @@ function ScreenContent() {
           <section className="screen-section">
             <div className="section-heading">
               <span>PROJECTS</span>
-              <span>6 ENTRIES</span>
+              <span>5 ENTRIES</span>
             </div>
             <div className="project-list">
               {projects.map((project) => (
@@ -462,7 +501,7 @@ function ScreenContent() {
 
         {activeTab === 'ABOUT' && (
           <section className="screen-section text-section">
-            <div className="section-heading"><span>ABOUT</span><span>PROFILE</span></div>
+            <div className="section-heading"></div>
             <h2>A little about me</h2>
             <p>
               I'm an engineering student at Cornell who loves building things, figuring out how stuff works, and getting way too invested in random projects. 
@@ -516,7 +555,7 @@ function ScreenContent() {
 
         {activeTab === 'CONTACT' && (
           <section className="screen-section text-section">
-            <h2>Contact</h2>
+            <h2></h2>
             <p>For questions, opportunities, or collaborations, please send me an email!</p>
             <a className="contact-link" href="mailto:zacharyaa23@gmail.com">zacharyaa23@gmail.com ↗</a>
             <div className="contact-links">
