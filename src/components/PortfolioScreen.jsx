@@ -12,7 +12,7 @@ const projects = [
     content: [
       {
         heading: 'Overview',
-        text: 'A volumetric display is a type of display that creates the illusion of a 3D image by projecting light at different positions in physical space, rather than displaying everything on a flat screen. For this project, I built a spinning LED display using an 8x8 LED matrix, motors, and a slip ring. By rotating the matrix at high speeds and using an ESP32 to precisely control when each LED flashes, I could display different slices of an image as the matrix moved through space. When timed correctly, these flashes combine to create the appearance of a three-dimensional image floating in the air, even though the display itself is just a single two-dimensional LED matrix.'
+        text: 'A volumetric display is a type of display that creates the illusion of a 3D image by projecting light at different positions in physical space. For this project, I built a spinning LED display using an 8x8 LED matrix, motors, and a slip ring. By rotating the matrix at high speeds and using an ESP32 to precisely control when each LED flashes, I could display different slices of an image as the matrix moved through space. When timed correctly, these flashes combine to create the appearance of a three-dimensional image floating in the air, even though the display itself is just a single two-dimensional LED matrix.'
       },
       {
         heading: 'First Prototype and some parts',
