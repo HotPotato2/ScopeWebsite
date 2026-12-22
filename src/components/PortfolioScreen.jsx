@@ -16,7 +16,7 @@ const projects = [
       },
       {
         heading: 'First Prototype and some parts',
-        text: 'The CAD model of my first prototype that completely fell apart when I tried to spin it. Realized I had to redesign everything with better tolerance, add a top support with bearings, and add a mechanism to tighten the pulley belt.',
+        text: 'The CAD model of my first prototype that completely fell apart when I tried to spin it. Realized I had to redesign everything with better tolerance, add a top support with bearings, and add a mechanism to tighten the pulley belt. The image on the right is the top support bracket in the next design I made.',
         mediaColumns: 3,
         media: [
           {
@@ -42,13 +42,32 @@ const projects = [
         image: `/images/VDisplayAssembly.png`
       },
       {
+        mediaColumns: 3,
+        media: [
+          {
+            type: 'image',
+            src: '/images/VDisplaySectionAnalysis.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/VDisplayLEDClamp.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/VDisplayBase.png',
+            width: '100%', 
+          }
+        ]
+      },
+      {
         heading: 'Most Recent Assembly',
-        text: 'Describe how the finished prototype worked.',
+        text: "I know it looks like a bit of a mess of wires, but as it is still in the prototyping phase, I haven't yet soldered the wires onto the buck converter and I still need a breadboard on the right to make 3 voltage dividers so I can feed the 5V signal from the BLDC motor driver into the input pins of my ESP32 which expect a 3.3V signal." ,
         image: `/images/VDisplayIRL.jpeg`
       },
       {
         heading: 'Video of First Static Image',
-        text: 'Describe how the finished prototype worked.',
         media: [
           {
             type: "video",
