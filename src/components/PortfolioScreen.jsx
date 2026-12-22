@@ -63,7 +63,7 @@ const projects = [
       },
       {
         heading: 'Most Recent Assembly',
-        text: "I know it looks like a bit of a mess of wires, but as it is still in the prototyping phase, I haven't yet soldered the wires onto the buck converter and I still need a breadboard on the right to make 3 voltage dividers so I can feed the 5V signal from the BLDC motor driver into the input pins of my ESP32 which expect a 3.3V signal." ,
+        text: "I know it looks like a bit of a mess of wires, but as it is still in the prototyping phase, I haven't yet soldered the wires onto the buck converter and I still need the breadboard on the left to make 3 voltage dividers so I can feed the 5V signal from the BLDC motor driver into the input pins of my ESP32 which expect a 3.3V signal." ,
         image: `/images/VDisplayIRL.jpeg`
       },
       {
