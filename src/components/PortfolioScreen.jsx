@@ -4,9 +4,9 @@ import { SCREEN } from '../config.js';
 const projects = [
   {
     number: '01',
-    title: 'Volumetric Display; Creates 3D Images',
+    title: 'Volumetric Display',
     type: 'Mechatronics Project',
-    summary: 'Over a couple weeks, I prototyped and built an ESP32-controlled volumetric display prototype using a rotating LED matrix.',
+    summary: 'Over a couple weeks in my dorm, I prototyped and built an ESP32-controlled volumetric display prototype using a rotating LED matrix.',
     image: `/images/VDisplayIRL.jpeg`,
 
     content: [
@@ -45,30 +45,82 @@ const projects = [
     content: [
       {
         heading: 'Background',
-        text: 'Over my internship at Mount Sinai’s BioDesign Engineering Lab, I worked with surgeons to identify areas of unmet clinical need.'
+        text: "Over my internship at Mount Sinai's BioDesign Engineering Lab, I was tasked with speaking with surgeons to identify opportunities to improve existing medical devices. One case that stood out to me was about a procedure called Anterior Cervical Discectomy and Fusion (ACDF), where multiple vertebrae of the spine are fused together. It is used to treat conditions such as degenerative disc disease, spinal stenosis, and other issues with the discs. During conversations with spine surgeons, I learned that although ACDF is commonly performed in the middle of the cervical spine, operating at the upper and lower cervical levels can be particularly challenging. At these levels, surrounding anatomy, such as the mandible and sternum, can obstruct the surgeon’s view and limit access to the vertebrae. This makes it difficult to properly position and secure existing versions of the ACDF plates, particularly in patients with short necks or barrel chests."
       },
       {
-        heading: 'Problem Identification',
-        text: 'Explain the challenges associated with accessing upper and lower cervical levels during ACDF procedures.'
+        heading: 'First Drawings',
+        text: 'I started by sketching out what I thought the hybrid plate could look like and then turned those ideas into an initial model. After putting together the first design, I met with the surgeon to go over the idea and talk about how it would actually be used during surgery. During that meeting, he brought up the idea of making one side of the plate zero-profile, so that it would sit in between the vertebrae instead of sticking out from the front.',
+        image: `/images/ACDFV1Assembly.png`,
+        imageWidth: '70%'
       },
       {
-        heading: 'Design Process',
-        text: 'Describe how you developed thinner plates and optimized screw trajectories.',
-        image: `/images/ACDFFront.png`,
-        imageWidth: '50%',
-        imageHeight: '800px'
-      },
-      {
-          image: `/images/ACDFSide.png`,
-        imageWidth: '50%',
-        imageHeight: '800px'
+        heading: 'Subsequent Designs',
+        text: "For the next version, I started incorporating this feedback and experimenting with different ways to attach the plate and position the screws. One of my earlier designs had two separate screw heads, but after discussing it with the surgeon, I learned that many existing ACDF plates use a locking mechanism to prevent the screws from backing out after implantation. This led to my third version, which incorporated a locking mechanism while keeping the hybrid profile. I brought this version back to the surgeon, and he was happy with the direction it was going in.",
+        mediaColumns: 3,
+        media: [
+          {
+            type: 'image',
+            src: '/images/ACDFV2.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/ACDFV1Spine.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/ACDFV2IRL.jpeg',
+            width: '100%', 
+          }
+        ]
       },
       {
         heading: 'Final Designs',
-        text: 'Explain the final designs and the engineering decisions behind them.',
-        image: `/images/selfie.jpeg`,
-        imageWidth: '50%',
-        imageHeight: '800px'
+        text: "Once I had a design that the surgeon was happy with, I spent a lot of time researching existing ACDF plates and comparing their dimensions, screw configurations, and locking mechanisms. I wanted to make sure that what I was designing was actually realistic and could be manufactured. I also continued adjusting the plate thickness and screw angles to make the implant as low-profile as possible without interfering with the screws or locking mechanism. One thing I didn't fully appreciate going into the project was how much of biomedical engineering involves justifying every little decision. It wasn't necessarily about coming up with a completely new design, but understanding why each feature needed to be there and making sure it would work in practice. I had to think about everything from how the surgeon would reach the screws to whether the instruments could fit around the plate and whether the final dimensions made sense compared to existing implants. A lot of the work was going back and forth between the CAD model, existing devices, and feedback from the surgeon until the design started to come together.",
+        mediaColumns: 2,
+        media: [
+          {
+            type: 'image',
+            src: '/images/selfie.jpeg',
+            width: '60%', 
+          },
+          {
+            type: 'image',
+            src: '/images/ACDFTop.png',
+            width: '100%', 
+          }
+        ]
+      },
+      {
+        mediaColumns: 3,
+        media: [
+          {
+            type: 'image',
+            src: '/images/ACDFV3Section.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/ACDFFront.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/ACDFSide.png',
+            width: '100%', 
+          }
+        ]
+      },
+      {
+        heading: "Final Video I made using Fusion animation for BioDesign's intern demo day!",
+        media: [
+          {
+            type: "video",
+            src: "/videos/ACDFVid.mp4",
+            width: "100%"
+          }
+        ]
       }
     ],
 
@@ -79,7 +131,7 @@ const projects = [
     number: '03',
     title: "Chua's Circuit",
     type: 'Playing Around With Electronics',
-    summary: 'I built a working Chua’s circuit from scratch, exploring how a simple arrangement of electronic components can produce complex, seemingly random behavior',
+    summary: 'For fun, I built Chua’s circuit, exploring how a simple arrangement of electronic components can produce complex, seemingly random behavior',
     image: `/images/ChuaCover.png`,
 
     content: [
@@ -88,11 +140,20 @@ const projects = [
         text: 'In a world full of unpredictable events, the idea that computers are unable to produce random numbers always felt so alien to me. When I took a cybersecurity class during my senior year of high school and worked on encryption algorithms, the topic of computer randomness in the context of cryptography became incredibly important. I remember being blown away that companies like Cloudflare use pictures of a wall of lava lamps as a starting point for creating secure encryption keys for their clients. Later, as I realized I wanted to learn about and build electronics, a first project that seemed interesting to me was building a circuit that generates complex and unpredictable outputs despite being built from completely deterministic components. Wanting to see complex behavior emerge from simple hardware, I set out to build and completely understand Chua’s circuit, a simple deterministic chaos generator, with the added bonus of a cool pattern visible on my scope. I got a copy of The Art of Electronics shortly thereafter and started reading through the relevant sections, hoping to avoid following any sort of tutorials and instead understand how the circuit works as I built it. As one of my first electronics projects, my first challenge was translating the schematic into a working breadboard circuit. I had to learn how to read the pinout diagrams for the opamps and understand how to avoid frying them. I learned that troubleshooting is a process of narrowing things down and that instead of changing several things at once, it is much more useful to check each connection with a multimeter and really understand what each part should be doing. More generally, I learned so much about how to look at a wider circuit in discrete components and predict how each section is supposed to behave. Eventually, seeing the circuit produce the chaotic patterns Id been reading about made the troubleshooting worthwhile, and that process taught me so much about what I love about engineering.'
       },
       {
-        heading: 'Mechanical Design',
-        text: 'Describe the mechanical design.',
-        image: `/images/ChuaDesk.png`,
-        imageWidth: '50%',
-        imageHeight: '800px'
+        heading: 'Setup & Diagrams',
+        mediaColumns: 2,
+        media: [
+          {
+            type: 'image',
+            src: '/images/ChuaDesk.png',
+            width: '100%', 
+          },
+          {
+            type: 'image',
+            src: '/images/ChuaDiagram.png',
+            width: '100%', 
+          },
+        ]
       },
       {
         heading: 'Some good images of the double-scroll attractor',
@@ -231,7 +292,7 @@ function ScreenContent() {
         </section>
 
         <nav className="screen-tabs" aria-label="Portfolio sections">
-          {['WORK', 'ABOUT', 'CONTACT'].map((tab) => (
+          {['WORK', 'ABOUT', 'CONTACT', 'RECOMMENDATION LETTER'].map((tab) => (
             <button
               key={tab}
               className={activeTab === tab ? 'screen-tab active' : 'screen-tab'}
@@ -365,7 +426,7 @@ function ScreenContent() {
               style={{ width: '200px', height: '240px', objectFit: 'cover', verticalAlign: 'middle', marginRight: '30px' }}
             />
             <p>
-              I've organized and led STEM outreach initiatives across NYC and internationally,
+              I also really enjoy doing STEM-related outreach, and I've organized and led initiatives across NYC and internationally,
               working with schools, museums, and community organizations to introduce students
               to engineering, robotics, and design.
             </p>
@@ -413,6 +474,19 @@ function ScreenContent() {
             <div className="contact-links">
               <a href="https://www.linkedin.com/" target="zachary-aaron-57945332a" rel="noreferrer">LINKEDIN</a>
             </div>
+          </section>
+        )}
+
+        {activeTab === 'RECOMMENDATION LETTER' && (
+          <section className="screen-section text-section">
+            <div className="section-heading"><span>RECOMMENDATION LETTER</span><span></span></div>
+            <h2>Recommendation Letter</h2>
+            <p>From my first internship!</p>
+            <img
+              src={`/images/RecLetter.png`}
+              alt="RecLetter"
+              style={{ width: '1500px', height: '2000px', objectFit: 'cover', border: '9px solid #000', verticalAlign: 'middle', marginRight: '30px' }}
+            />
           </section>
         )}
 
