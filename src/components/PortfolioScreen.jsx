@@ -513,6 +513,11 @@ function ScreenContent() {
               alt="Climbing Pic"
               style={{ width: '200px', height: '240px', objectFit: 'cover', verticalAlign: 'middle', marginRight: '30px' }}
             />
+            <img
+              src={`/images/PortSelfie.jpeg`}
+              alt="Selfie Pic"
+              style={{ width: '200px', height: '240px', objectFit: 'cover', verticalAlign: 'middle', marginRight: '30px' }}
+            />
             <p>
               I also really enjoy doing STEM-related outreach, and I've organized and led initiatives across NYC and internationally,
               working with schools, museums, and community organizations to introduce students
