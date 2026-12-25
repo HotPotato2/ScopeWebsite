@@ -148,11 +148,11 @@ SCREEN STUFFSSS
 
 .screen-tab {
   position: relative;
-  padding: 15px 0;
+  padding: 22px 0;
   border: 0;
   background: none;
   color: #555;
-  font: 16px Arial, Helvetica, sans-serif;
+  font: 20px Arial, Helvetica, sans-serif;
   cursor: pointer;
 }
 
